@@ -1,0 +1,65 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #fff9c4, #ffeb3b);
+    text-align: center;
+    color: #333;
+}
+
+/* CONTENEDOR */
+.container, .mensaje {
+    margin-top: 100px;
+    padding: 20px;
+    animation: aparecer 1.5s ease;
+}
+
+/* TITULOS */
+h1 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+/* TEXTO */
+p {
+    font-size: 18px;
+    max-width: 600px;
+    margin: auto;
+}
+
+/* BOTONES */
+button {
+    margin-top: 30px;
+    padding: 12px 25px;
+    border: none;
+    background: #fbc02d;
+    color: white;
+    font-size: 18px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #f57f17;
+    transform: scale(1.1);
+}
+
+/* IMAGEN */
+img {
+    width: 300px;
+    margin: 20px 0;
+    border-radius: 15px;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
+}
+
+/* ANIMACIÓN */
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
